@@ -84,7 +84,7 @@ The application will stores some preferences on localStorage with key:
 3. clubSort -> Stores preferred sorting order for club list (asc/desc)
 
 # Documentation
-A complete walkthrough of the application, including screenshot and feature explanation can be found in DOCUMENTATION.pdf
+A complete walkthrough of the application, including screenshot and feature explanation can be found in Documentation.pdf
 
 # Author
 Kevin Petersen
